@@ -1,0 +1,10 @@
+line-length = 120
+target-version = "py310"
+
+[lint]
+select = ["E", "F", "W", "I"]
+
+[lint.per-file-ignores]
+# Starter files intentionally contain unused arguments and TODO stubs.
+"lessons/*/starter.py" = ["F841"]
+"lessons/*/test_lesson.py" = ["E501"]
